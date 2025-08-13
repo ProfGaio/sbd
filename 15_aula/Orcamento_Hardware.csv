@@ -1,0 +1,16 @@
+﻿Item;Marca/Modelo;Descrição Técnica;Quantidade;Volume;Preço Unitário (R$);Fornecedor;
+1;Arduino Uno;;10;unidade;1.00;
+2;Sensor de temperatura para Arduino;;;unidade;1.01;
+3;Sensor de luz para Arduino;;;unidade;1.02;
+4;Sensor de movimento;;;unidade;1.03;
+5;Sensor de cor;;;unidade;1.04;
+6;Display para Arduino;;;unidade;1.05;
+7;Kit LEDs Arduino;;;kit;1.06;
+8;Micro:bit;;4;unidade;1.07;
+9;Protoboard (placa de ensaio);;10;unidade;1.08;
+10;Buzzer (Piezo);;10;unidade;1.09;
+11;Resistor para Arduino;;;kit;1.10;
+12;Push Button;;;kit;1.11;
+13;Kit Carrinho ou braço robótico p/ Arduino;;;kit;1.12;
+14;Cabeamento Par-trançado Cat5e ou Cat6;;;metro ou caixa;1.13;
+15;Conector RJ-45 Cat5e ou Cat6;;;unidade ou pacote;1.14;
